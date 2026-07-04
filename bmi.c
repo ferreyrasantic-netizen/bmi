@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    float peso, altura;
+	float peso, altura;
 	float i_coorporal;
 	
 	printf("Ingrese el peso en kg: \n");
@@ -16,6 +16,15 @@ int main(void) {
 	printf(" 18.5 a 24.9  |  Normal    \n");
 	printf(" 25.0 a 29.9  |  Sobrepeso \n");
 	printf("     >=30     |  Obesidad\n");
+	printf("\n");
+	if (i_coorporal >=30)
+		printf("Usted tiene Obesidad\n");
+	else if(i_coorporal >=25)
+		printf("Usted tiene Sobrepeso \n");
+	else if(i_coorporal >=18.5)
+		printf("Usted tiene un indice Normal\n");
+	else
+		printf("Usted tiene Bajo peso\n");	
 	
 	
 	return 0;
