@@ -4,12 +4,22 @@ int main(void) {
 	float peso, altura;
 	float i_coorporal;
 	
-	printf("Ingrese el peso en kg: \n");
-	scanf("%f",&peso);
+	do {
+		printf("Ingrese el peso en kg: \n");
+		scanf("%f",&peso);
+		if(peso<=0 )
+			printf("El peso ingresada no esta en el rango permitido.\n");
+	} while (peso<=0 );
+	do {
 	printf("Ingrese su altura en metros: \n");
 	scanf("%f",&altura);
+	if(altura<=0 )
+		printf("La altura ingresada no esta en el rango permitido.\n");
+	} while (altura<=0 );
+	printf("\n");
 	i_coorporal= peso / (altura * altura);
 	printf("Su indice de masa corporal es: %.2f\n",i_coorporal);
+	printf("\n");
 	printf("    Indice    |  Condicion \n");
 	printf("-----------------------------\n");
 	printf("    <18.5     |  Bajo peso \n");
@@ -29,4 +39,3 @@ int main(void) {
 	
 	return 0;
 }
-
